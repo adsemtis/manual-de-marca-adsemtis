@@ -8,7 +8,7 @@ Skill de Claude Code que lleva a una marca desde cero hasta un manual completo e
 Copia la carpeta `skill/` a `~/.claude/skills/manual-de-marca/` y pide: «haz el manual de marca de X».
 
 ## Qué incluye
-- `skill/SKILL.md`: el flujo de 10 pasos.
+- `skill/SKILL.md`: el flujo de 9 pasos.
 - `skill/referencias/`: guías propias (estrategia e identidad, descubrimiento y tono, sistema para Claude Design).
 
 ## Para quién
